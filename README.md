@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0904-fruit-into-baskets](https://github.com/Vishal-Rghv/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Binary Search
 |  |
@@ -12,9 +13,14 @@
 ## Sliding Window
 |  |
 | ------- |
+| [0904-fruit-into-baskets](https://github.com/Vishal-Rghv/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Prefix Sum
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Hash Table
+|  |
+| ------- |
+| [0904-fruit-into-baskets](https://github.com/Vishal-Rghv/Leetcode/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
