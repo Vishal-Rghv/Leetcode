@@ -9,7 +9,7 @@ public:
         {
             mpp[fruits[right]]++;
 
-            if(mpp.size()>2)
+            while(mpp.size()>2)
             {
                 mpp[fruits[left]]--;
 
