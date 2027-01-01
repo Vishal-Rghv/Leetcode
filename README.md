@@ -4,12 +4,14 @@
 ## Array
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Vishal-Rghv/Leetcode/tree/master/0035-search-insert-position) |
 | [0904-fruit-into-baskets](https://github.com/Vishal-Rghv/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [3842-toggle-light-bulbs](https://github.com/Vishal-Rghv/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
+| [0035-search-insert-position](https://github.com/Vishal-Rghv/Leetcode/tree/master/0035-search-insert-position) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
 |  |
