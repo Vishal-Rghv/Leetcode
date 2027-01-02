@@ -4,6 +4,7 @@
 ## Array
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Vishal-Rghv/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Vishal-Rghv/Leetcode/tree/master/0035-search-insert-position) |
 | [0904-fruit-into-baskets](https://github.com/Vishal-Rghv/Leetcode/tree/master/0904-fruit-into-baskets) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -11,6 +12,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Vishal-Rghv/Leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Vishal-Rghv/Leetcode/tree/master/0035-search-insert-position) |
 | [1004-max-consecutive-ones-iii](https://github.com/Vishal-Rghv/Leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Sliding Window
